@@ -87,7 +87,7 @@ const RESORTS = [
   { title: 'Corviglia / St. Moritz', canton: 'GR', lat: 46.51, lon: 9.82, passes: [], url: 'https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi', url2: BF('st-moritz-corviglia'), logo: 'images/logos/corviglia-st-moritz.png' },
   { title: 'Corvatsch - Furtschellas', canton: 'GR', lat: 46.43, lon: 9.80, passes: [], url: 'https://www.infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=de', url2: BF('corvatsch-furtschellas'), logo: 'images/logos/corvatsch-furtschellas.png' },
   { title: 'Diavolezza - Lagalb', canton: 'GR', lat: 46.41, lon: 9.97, passes: [], url: BF_MAP('diavolezza'), url2: BF('diavolezza'), logo: 'images/logos/diavolezza.png' },
-  { title: 'Savognin', canton: 'GR', lat: 46.58, lon: 9.60, passes: [], url: BF_MAP('savognin'), url2: BF('savognin') },
+  { title: 'Savognin', canton: 'GR', lat: 46.58, lon: 9.60, passes: [], url: BF_MAP('savognin'), url2: BF('savognin'), logo: 'images/logos/savognin.png' },
   { title: 'Obersaxen Mundaun Val Lumnezia', canton: 'GR', lat: 46.74, lon: 9.10, passes: [], url: BF_MAP('pizmundaun'), url2: BF('pizmundaun'), logo: 'images/logos/obersaxen.png' },
   { title: 'Brigels - Waltensburg - Andiast', canton: 'GR', lat: 46.77, lon: 9.06, passes: [], url: BF_MAP('brigels'), url2: BF('brigels'), logo: 'images/logos/brigels.png' },
   { title: 'Splügen / Rheinwald', canton: 'GR', lat: 46.55, lon: 9.32, passes: [], url: BF_MAP('spluegen-rheinwald'), url2: BF('spluegen-rheinwald'), logo: 'images/logos/spluegen.png' },
